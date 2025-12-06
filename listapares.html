@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista de pares</title>
+</head>
+<body>
+    <h1>Lista dos pares</h1>
+    <img src="https://content.imageresizer.com/images/memes/Yellow-Emoji-Face-meme-4.jpg" alt="" width="250">
+    <ul id="Lista"></ul>
+
+    <script>
+        let tag = document.getElementById("Lista");
+
+        for (let i = 1; i <= 50; i++) 
+        {
+        if (i% 2 === 0){
+        tag.innerHTML += "<li>Número" + i + "</li>" ;    
+        }
+        }
+
+</script>
+</body>
+</html>

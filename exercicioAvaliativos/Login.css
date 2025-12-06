@@ -1,0 +1,78 @@
+/* Pagina de Login */
+
+
+body {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(45deg, #4B85CE, #7D4FAF);
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin: 0;
+}
+
+section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-family: Helvetica;
+    text-align: center;
+    background-color: rgb(255, 255, 255);
+    border-radius: 20px;
+    width: 60vh;
+    padding: 20px;
+}
+
+h1 {
+    margin: 2vw 1vw 1vw 1vw;
+    padding: 7vw 1vw 7vw 1vw;
+    font-size: 5vw;
+}
+
+input[type="Email"] {
+    font-size: 2vw;
+    width: 55vw;
+    height: 5vw;
+    border: none;
+    outline: none;
+    border-bottom: 2px solid #636363;
+    border-radius: 2px;
+    background: none;
+    box-shadow: none;
+}
+
+
+input[type="Password"] {
+    font-size: 2vw;
+    width: 55vw;
+    height: 5vw;
+    border: none;
+    outline: none;
+    border-bottom: 2px solid #636363;
+    border-radius: 2px;
+    background: none;
+    box-shadow: none;
+}
+
+button[type="submit"] {
+    background: linear-gradient(45deg, #4B85CE, #7D4FAF);
+    color: white;               
+    border: none;              
+    margin: 3.5vw 1vw 6vw 1vw;
+    padding: 2vw 25vw;
+    font-size: 2vw;          
+    border-radius: 2px;        
+    cursor: pointer;        
+    justify-content: center;
+    align-items: center;
+}
+
+p {
+    color: #636363;
+}
+
+p a {
+    text-decoration: none;
+    color: 4B85CE;
+}

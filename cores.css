@@ -1,0 +1,36 @@
+body {
+    background-color: rgb(41, 41, 41);
+    font-family: sans-serif;
+    margin: 1;
+    text-align: center;
+}
+
+h1 {
+    margin: 0;
+    /* da pra usar o padding pra fazer uma "margem ao contrario" tornando o texto mais centralizado dentro do bloco */
+}
+
+main {
+    padding: 16px
+}
+
+section {
+    background-color: rgb(100, 100, 100);
+    padding: 15px;
+    border-radius: 8px;
+    margin: 10px;
+}
+
+body {
+  color: rgb(255, 255, 255);
+}
+
+.seila a {
+    text-decoration: none;
+    color: aliceblue;
+    border-bottom: 2px solid floralwhite;
+}
+.exemploclass {
+    background-color: rgb(54, 54, 54);
+
+}
